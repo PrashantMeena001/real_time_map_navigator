@@ -1,0 +1,6 @@
+-std=c++17
+-Iinclude
+-I/opt/homebrew/include/SDL2
+-D_THREAD_SAFE
+-isysroot
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk
